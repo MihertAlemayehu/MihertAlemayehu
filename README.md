@@ -1,69 +1,86 @@
-👋 Hi, I'm Mhret Alemayehu
-💻 Data Science Student | Frontend Developer
 
-"Learning every day, building with passion, and turning ideas into reality."
+# Mhret Alemayehu
 
-🚀 About Me
+### Data Science Student | Frontend Developer
 
-🎓 2nd-Year Data Science Student
-💻 Frontend Developer passionate about building modern and responsive web applications
-📊 Interested in Data Science, Data Analysis, and Machine Learning
-🌱 Currently improving my programming and problem-solving skills
-🎯 Passionate about technology, creativity, and continuous learning
-🇪🇹 Based in Ethiopia
+Building modern web experiences and exploring the world of data.
 
-💻 Tech Stack
-🌐 Frontend Development
+---
 
-HTML5 • CSS3 • JavaScript • React.js • Responsive Web Design
+## About Me
 
-📊 Data Science & Analytics
+Hello! I'm **Mhret Alemayehu**, a second-year Data Science student and Frontend Developer from Ethiopia.
 
-Python • NumPy • Pandas • Matplotlib • Data Analysis
+- 🎓 2nd-Year Data Science Student
+- 💻 Passionate about Frontend Development
+- 📊 Interested in Data Science and Machine Learning
+- 🌱 Continuously learning and building new projects
+- 🎯 Focused on creating meaningful digital experiences
 
-🖥️ Programming Languages
+---
 
-Python • JavaScript • Java • C++
+## Tech Stack
 
-🗄️ Databases
+**Frontend Development**
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react" />
+</p>
 
-MySQL • SQL
+**Data Science & Programming**
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,cpp" />
+</p>
 
-🔧 Tools & Technologies
+**Tools & Technologies**
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,mysql" />
+</p>
 
-Git • GitHub • VS Code • Jupyter Notebook
+---
 
-🏗️ Skills & Interests
-Area	Description
-🌐 Frontend Development	Creating responsive and user-friendly websites
-📊 Data Science	Exploring and analyzing real-world datasets
-🐍 Python Programming	Solving problems and working with data
-📈 Data Visualization	Turning data into meaningful insights
-🧠 Problem Solving	Developing logical and efficient solutions
-🤝 Collaboration	Learning and building projects with others
-🌱 Currently Learning
-Advanced JavaScript and React.js
-Python for Data Science
-Data Structures and Algorithms
-Data Analysis and Visualization
-Machine Learning Fundamentals
-📂 What I'm Working On
-Building modern and responsive websites
-Practicing Python and Data Science projects
-Improving my frontend development skills
-Exploring real-world data analysis projects
-📊 GitHub Stats
+## Currently Learning
 
-!GitHub Stats
+- Advanced JavaScript and React
+- Python for Data Science
+- Data Analysis and Visualization
+- Machine Learning Fundamentals
+- Data Structures and Algorithms
 
-!Top Languages
+---
 
-📫 Connect With Me
-💻 GitHub: Mhret Alemayehu
-💼 LinkedIn: Connect with me
-📧 Email: YOUR_EMAIL
-✨ A Little Motivation
+## GitHub Statistics
 
-"Great things are built one line of code at a time. Keep learning, keep building, and never stop growing!"
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
 
-⭐ Thanks for visiting my GitHub profile! 🚀
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+## Connect With Me
+
+<p align="left">
+  <a href="https://github.com/YOUR_GITHUB_USERNAME">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="YOUR_LINKEDIN_URL">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:YOUR_EMAIL">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>"Great things are built one line of code at a time."</i>
+</p>
+
+<p align="center">
+  Thanks for visiting my profile!
+</p>
